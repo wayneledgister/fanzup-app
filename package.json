@@ -27,12 +27,12 @@
     "trace:check": "node scripts/traceability.mjs --check"
   },
   "devDependencies": {
-    "@playwright/test": "^1.64.1",
-    "@supabase/supabase-js": "^2.118.0",
+    "@playwright/test": "^1.66.0",
+    "@supabase/supabase-js": "^2.120.1",
     "@types/node": "^22.20.5",
     "otplib": "^12.0.1",
     "supabase": "^2.119.0",
-    "tsx": "^4.23.15",
+    "tsx": "^4.23.16",
     "typescript": "~7.0.2"
   }
 }
