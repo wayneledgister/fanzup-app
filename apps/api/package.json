@@ -16,12 +16,12 @@
     "api:routes": "tsx scripts/api-routes.ts"
   },
   "dependencies": {
-    "@anthropic-ai/sdk": "^1.14.0",
+    "@anthropic-ai/sdk": "^1.21.0",
     "@fanzup/mock-escrow": "workspace:*",
     "@fanzup/shared": "workspace:*",
     "@fastify/cors": "^11.4.0",
-    "fastify": "^5.12.8",
-    "jose": "^6.2.15",
+    "fastify": "^5.12.10",
+    "jose": "^6.3.1",
     "postgres": "^3.4.7",
     "stripe": "^18.3.0",
     "zod": "^3.25.0"
@@ -29,7 +29,7 @@
   "devDependencies": {
     "@types/node": "^22.15.0",
     "tsup": "^8.5.0",
-    "tsx": "^4.20.0",
+    "tsx": "^4.23.16",
     "typescript": "~5.9.3",
     "vitest": "^3.2.0"
   }
